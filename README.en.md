@@ -1,4 +1,4 @@
-<p align="center"><img src="figuras/portada.jpg" alt="Gas field at sunset" width="100%"><br><sub>Illustrative image generated with AI.</sub></p>
+<p align="center"><img src="figuras/portada.jpg" alt="Gas field at sunset" width="100%"><br>
 
 # Vaca Muerta: is Argentina self-sufficient in natural gas?
 
@@ -92,7 +92,7 @@ cd notebooks
 
 ## Background
 
-The project was inspired by a group assignment for the Introduction to Data Science course (Data Science and AI degree, 2026), which analyzed the same production and consumption dataset. This is an individual version rebuilt from scratch: research question, additional sources, code, forecast validation and conclusions.
+The project was inspired by a group assignment for the Introduction to Data Science course (Associate Degree in Data Science and AI, 2026), which analyzed the same production and consumption dataset. This is an individual version rebuilt from scratch: research question, additional sources, code, forecast validation and conclusions.
 
 The code was developed with AI assistance (Claude). The questions, analytical decisions and conclusions are the author's own, and are documented in [docs/BITACORA.md](docs/BITACORA.md).
 
