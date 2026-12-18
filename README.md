@@ -1,4 +1,4 @@
-<p align="center"><img src="figuras/portada.jpg" alt="Yacimiento de gas al atardecer" width="100%"><br><sub>Imagen ilustrativa generada con IA.</sub></p>
+<p align="center"><img src="figuras/portada.jpg" alt="Yacimiento de gas al atardecer" width="100%"><br>
 
 # Vaca Muerta: ¿Argentina se autoabastece de gas?
 
@@ -103,7 +103,7 @@ Los notebooks se ejecutan en orden: `01` genera las tablas que usan `02` y `03`.
 
 ## Origen del proyecto
 
-El proyecto se inspira en un trabajo práctico grupal de la materia Introducción a la Ciencia de Datos (Tecnicatura en Ciencia de Datos e IA, 2026), que analizaba el mismo dataset de producción y consumo. Esta versión es individual y se rehízo desde cero: pregunta de investigación, fuentes adicionales, código, validación del pronóstico y conclusiones.
+El proyecto se inspira en un trabajo práctico grupal de la materia Introducción a la Ciencia de Datos (Tecnicatura Universitaria en Ciencia de Datos e IA, 2026), que analizaba el mismo dataset de producción y consumo. Esta versión es individual y se rehízo desde cero: pregunta de investigación, fuentes adicionales, código, validación del pronóstico y conclusiones.
 
 El código se desarrolló con asistencia de IA (Claude). Las preguntas, las decisiones de análisis y las conclusiones son del autor, y quedan registradas en [docs/BITACORA.md](docs/BITACORA.md).
 
