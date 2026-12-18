@@ -1,0 +1,11 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.env
+*.db
+_original/
+# Supera el límite de 100 MB de GitHub; se descarga de la fuente (ver datos/DATOS.md)
+datos/crudos/gas_shale_tight_por_yacimiento.csv
+# Plan de trabajo interno, no se publica
+PROYECTO.md

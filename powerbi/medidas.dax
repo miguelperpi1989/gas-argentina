@@ -1,0 +1,99 @@
+// Medidas DAX del tablero "Vaca Muerta: ¿Argentina se autoabastece de gas?"
+// Crear una tabla vacía llamada "Medidas" (Inicio > Escribir datos > Aceptar) y agregar cada medida en ella.
+// Unidades: millones de m³ (MMm³).
+
+// ---------- Balance ----------
+
+Producción = SUM ( f_balance[produccion_mmm3] )
+
+Consumo = SUM ( f_balance[consumo_mmm3] )
+
+Cobertura % =
+DIVIDE ( [Producción], [Consumo] )
+// Formato: porcentaje, 0 decimales. Más de 100 % = el país produce más de lo que consume.
+
+Saldo estimado = [Producción] - [Consumo]
+
+Años con déficit =
+COUNTROWS (
+    FILTER (
+        VALUES ( d_calendario[anio] ),
+        CALCULATE ( [Producción] ) < CALCULATE ( [Consumo] )
+            && NOT ISBLANK ( CALCULATE ( [Consumo] ) )
+    )
+)
+
+// ---------- Vaca Muerta ----------
+
+Producción por tipo = SUM ( f_produccion_tipo[mmm3] )
+
+No convencional =
+CALCULATE ( [Producción por tipo], f_produccion_tipo[tipo] IN { "Shale", "Tight" } )
+
+% No convencional =
+DIVIDE ( [No convencional], [Producción por tipo] )
+
+Producción empresa = SUM ( f_produccion_empresa[mmm3] )
+
+% del total (empresa) =
+DIVIDE ( [Producción empresa], CALCULATE ( [Producción empresa], ALL ( f_produccion_empresa[empresa] ) ) )
+
+// ---------- Invierno ----------
+
+Consumo sector = SUM ( f_consumo_sector[mmm3] )
+
+Consumo hogares =
+CALCULATE ( [Consumo sector], f_consumo_sector[sector] = "Hogares" )
+
+Hogares invierno =
+CALCULATE ( [Consumo hogares], d_calendario[es_invierno] = TRUE () )
+
+Hogares verano =
+CALCULATE ( [Consumo hogares], d_calendario[estacion] = "Verano" )
+
+Invierno / verano (hogares) =
+DIVIDE ( [Hogares invierno], [Hogares verano] )
+// Formato: número con 1 decimal y sufijo "x".
+
+% del consumo (sector) =
+DIVIDE ( [Consumo sector], CALCULATE ( [Consumo sector], ALL ( f_consumo_sector[sector] ) ) )
+
+// ---------- Comercio exterior ----------
+
+Exportaciones =
+CALCULATE ( SUM ( f_comercio[mmm3] ), f_comercio[flujo] = "Exportación" )
+
+Importaciones =
+CALCULATE ( SUM ( f_comercio[mmm3] ), f_comercio[flujo] = "Importación" )
+
+Importaciones (negativo) = - [Importaciones]
+// Para el gráfico de barras: las importaciones hacia abajo y las exportaciones hacia arriba.
+
+Importaciones GNL =
+CALCULATE ( [Importaciones], f_comercio[punto] = "GNL (Escobar)" )
+
+Saldo comercial = [Exportaciones] - [Importaciones]
+
+// ---------- Pronóstico ----------
+
+Consumo real (hogares) =
+CALCULATE ( SUM ( f_pronostico[mmm3] ), f_pronostico[serie] = "Real" )
+
+Pronóstico (hogares) =
+CALCULATE ( SUM ( f_pronostico[mmm3] ), f_pronostico[serie] = "Pronóstico" )
+
+Pronóstico bajo = SUM ( f_pronostico[bajo] )
+
+Pronóstico alto = SUM ( f_pronostico[alto] )
+
+Pronóstico invierno 2026 =
+CALCULATE ( [Pronóstico (hogares)], d_calendario[anio] = 2026, d_calendario[es_invierno] = TRUE () )
+
+Error promedio (modelo) = AVERAGE ( f_backtest[error_abs_pct] ) / 100
+// Formato: porcentaje, 1 decimal.
+
+// ---------- Textos dinámicos (para títulos y tarjetas) ----------
+
+Título cobertura =
+"En " & MAX ( d_calendario[anio] ) & " la producción cubrió el "
+    & FORMAT ( [Cobertura %], "0 %" ) & " del consumo"

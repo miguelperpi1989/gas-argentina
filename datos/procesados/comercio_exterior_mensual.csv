@@ -1,0 +1,120 @@
+fecha,punto,mmm3,flujo
+2025-07-01,Chile,0.0,importación
+2025-07-01,GNL (Escobar),453.761,importación
+2025-08-01,Chile,0.0,importación
+2025-08-01,GNL (Escobar),225.035,importación
+2025-09-01,Chile,0.0,importación
+2025-09-01,GNL (Escobar),28.316,importación
+2025-10-01,Chile,0.0,importación
+2025-10-01,GNL (Escobar),0.003,importación
+2025-11-01,Chile,0.494,importación
+2025-11-01,GNL (Escobar),0.007,importación
+2025-12-01,Chile,0.0,importación
+2025-12-01,GNL (Escobar),4.36,importación
+2026-01-01,Chile,0.0,importación
+2026-01-01,GNL (Escobar),17.94,importación
+2026-01-01,Bolivia,7.183,importación
+2026-02-01,Chile,0.0,importación
+2026-02-01,GNL (Escobar),15.936,importación
+2026-02-01,Bolivia,8.355,importación
+2026-03-01,Chile,1.95,importación
+2026-03-01,GNL (Escobar),0.008,importación
+2026-03-01,Bolivia,18.053,importación
+2026-04-01,Chile,0.0,importación
+2026-04-01,GNL (Escobar),0.004,importación
+2026-04-01,Bolivia,30.221,importación
+2026-05-01,Chile,0.0,importación
+2026-05-01,GNL (Escobar),94.092,importación
+2026-05-01,Bolivia,59.335,importación
+2026-06-01,Chile,0.0,importación
+2026-06-01,GNL (Escobar),475.321,importación
+2026-06-01,Bolivia,28.562,importación
+2026-07-01,Chile,0.0,importación
+2026-07-01,GNL (Escobar),444.858,importación
+2026-07-01,Bolivia,34.687,importación
+2026-08-01,Chile,0.0,importación
+2026-08-01,GNL (Escobar),205.362,importación
+2026-08-01,Bolivia,88.367,importación
+2026-09-01,Chile,4.598,importación
+2026-09-01,GNL (Escobar),8.518,importación
+2026-09-01,Bolivia,44.018,importación
+2026-10-01,Chile,0.0,importación
+2026-10-01,GNL (Escobar),9.786,importación
+2026-10-01,Bolivia,0.0,importación
+2026-11-01,Chile,0.0,importación
+2026-11-01,GNL (Escobar),0.048,importación
+2026-11-01,Bolivia,0.0,importación
+2026-12-01,Chile,0.0,importación
+2026-12-01,GNL (Escobar),0.0,importación
+2026-12-01,Bolivia,0.0,importación
+2025-07-01,Brasil,0.001,exportación
+2025-07-01,Chile,218.722,exportación
+2025-07-01,Uruguay,12.636,exportación
+2025-08-01,Bolivia,0.0,exportación
+2025-08-01,Brasil,0.0,exportación
+2025-08-01,Chile,224.014,exportación
+2025-08-01,Uruguay,9.41,exportación
+2025-09-01,Bolivia,0.0,exportación
+2025-09-01,Brasil,0.0,exportación
+2025-09-01,Chile,132.699,exportación
+2025-09-01,Uruguay,7.494,exportación
+2025-10-01,Bolivia,0.379,exportación
+2025-10-01,Brasil,0.0,exportación
+2025-10-01,Chile,220.266,exportación
+2025-10-01,Uruguay,7.387,exportación
+2025-11-01,Bolivia,7.742,exportación
+2025-11-01,Brasil,0.0,exportación
+2025-11-01,Chile,243.279,exportación
+2025-11-01,Uruguay,6.091,exportación
+2025-12-01,Bolivia,12.872,exportación
+2025-12-01,Brasil,0.0,exportación
+2025-12-01,Chile,194.122,exportación
+2025-12-01,Uruguay,15.881,exportación
+2026-01-01,Bolivia,5.912,exportación
+2026-01-01,Brasil,0.0,exportación
+2026-01-01,Chile,253.037,exportación
+2026-01-01,Uruguay,12.929,exportación
+2026-02-01,Bolivia,3.006,exportación
+2026-02-01,Brasil,0.0,exportación
+2026-02-01,Chile,268.447,exportación
+2026-02-01,Uruguay,19.206,exportación
+2026-03-01,Bolivia,6.839,exportación
+2026-03-01,Brasil,0.028,exportación
+2026-03-01,Chile,313.439,exportación
+2026-03-01,Uruguay,28.969,exportación
+2026-04-01,Bolivia,12.506,exportación
+2026-04-01,Brasil,0.053,exportación
+2026-04-01,Chile,274.277,exportación
+2026-04-01,Uruguay,11.203,exportación
+2026-05-01,Bolivia,0.07,exportación
+2026-05-01,Brasil,0.0,exportación
+2026-05-01,Chile,248.464,exportación
+2026-05-01,Uruguay,9.722,exportación
+2026-06-01,Bolivia,0.0,exportación
+2026-06-01,Brasil,0.0,exportación
+2026-06-01,Chile,228.006,exportación
+2026-06-01,Uruguay,13.211,exportación
+2026-07-01,Bolivia,0.0,exportación
+2026-07-01,Brasil,0.0,exportación
+2026-07-01,Chile,226.461,exportación
+2026-07-01,Uruguay,12.713,exportación
+2026-08-01,Bolivia,0.0,exportación
+2026-08-01,Brasil,0.0,exportación
+2026-08-01,Chile,157.255,exportación
+2026-08-01,Uruguay,12.354,exportación
+2026-09-01,Bolivia,0.037,exportación
+2026-09-01,Brasil,1.883,exportación
+2026-09-01,Chile,98.465,exportación
+2026-09-01,Uruguay,11.504,exportación
+2026-10-01,Bolivia,35.344,exportación
+2026-10-01,Brasil,3.902,exportación
+2026-10-01,Chile,164.018,exportación
+2026-10-01,Uruguay,10.424,exportación
+2026-11-01,Bolivia,38.629,exportación
+2026-11-01,Brasil,2.885,exportación
+2026-11-01,Chile,144.971,exportación
+2026-11-01,Uruguay,6.524,exportación
+2026-12-01,Bolivia,19.689,exportación
+2026-12-01,Brasil,0.006,exportación
+2026-12-01,Chile,90.906,exportación
+2026-12-01,Uruguay,5.992,exportación
